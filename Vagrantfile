@@ -4,8 +4,6 @@ Vagrant.configure("2") do |config|
     db_name = ENV['DB_NAME'] || 'petclinic3'
     db_port = ENV['DB_PORT'] || '3306'
     db_host = ENV['DB_HOST'] || '192.168.56.11'
-    git_token = ENV['GIT_TOKEN'] || 'glpat-bJPOcERRQOhNmd1vIrDE3mM6MQpvOjEKdTozaWk5YQ8.01.171hb7xs2'
-    git_usr = ENV["GIT_USR"] || 'noname258'
 
     config.vm.box = "bento/ubuntu-26.04"
     config.vm.define "APP_VM" do |app_vm|
